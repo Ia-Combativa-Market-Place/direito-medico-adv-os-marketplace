@@ -44,7 +44,7 @@ Marketplace oficial do plugin **Direito Medico Adv-OS** — sistema operacional 
 ### Via CLI
 
 ```bash
-claude plugin marketplace add https://github.com/sbroggioadv/direito-medico-adv-os-marketplace
+claude plugin marketplace add https://github.com/Ia-Combativa-Market-Place/direito-medico-adv-os-marketplace
 claude plugin install direito-medico-adv-os@direito-medico-adv-os-marketplace
 ```
 
